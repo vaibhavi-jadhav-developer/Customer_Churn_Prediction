@@ -1,0 +1,12 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Virtual environments (just in case)
+.env
+venv/
+env/
+
+# Python cache (if any scripts are added later)
+__pycache__/
+*.py[cod]
